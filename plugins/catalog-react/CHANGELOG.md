@@ -1,5 +1,16 @@
 # @backstage/plugin-catalog-react
 
+## 1.4.1-next.2
+
+### Patch Changes
+
+- 81bee24c5de: Fixed bug in catalog filters where you could not click on the text to select a value.
+- 2898b6c8d52: Minor type tweaks for TypeScript 5.0
+- Updated dependencies
+  - @backstage/core-components@0.12.6-next.2
+  - @backstage/core-plugin-api@1.5.1-next.1
+  - @backstage/plugin-permission-react@0.4.12-next.1
+
 ## 1.4.1-next.1
 
 ### Patch Changes

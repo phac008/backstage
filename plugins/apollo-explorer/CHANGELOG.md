@@ -1,5 +1,13 @@
 # @backstage/plugin-apollo-explorer
 
+## 0.1.10-next.2
+
+### Patch Changes
+
+- Updated dependencies
+  - @backstage/core-components@0.12.6-next.2
+  - @backstage/core-plugin-api@1.5.1-next.1
+
 ## 0.1.10-next.1
 
 ### Patch Changes

@@ -1,5 +1,14 @@
 # @backstage/core-components
 
+## 0.12.6-next.2
+
+### Patch Changes
+
+- 7e60bee2dea: Split the `BackstageSidebar` style `drawer` class, such that the `width` property is in a separate `drawerWidth` class instead. This makes it such that you can style the `drawer` class in your theme again.
+- Updated dependencies
+  - @backstage/core-plugin-api@1.5.1-next.1
+  - @backstage/config@1.0.7
+
 ## 0.12.6-next.1
 
 ### Patch Changes
